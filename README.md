@@ -22,3 +22,8 @@
 ## 執行方式
 
 用 Android Studio 分別開啟各 Lab 資料夾，Sync 後執行即可。Lab16_2 需要先安裝並開啟過 Lab16_1。
+
+## 測試環境
+
+- Android Studio（內建 JDK 25）
+- Android 模擬器 Medium Phone API 37
