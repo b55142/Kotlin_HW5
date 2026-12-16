@@ -1,0 +1,13 @@
+# Android / Gradle 產生的檔案
+.gradle/
+.kotlin/
+build/
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+.DS_Store
+
+# 本機設定（含 SDK 路徑與 Google Maps API Key），不可上傳
+local.properties
